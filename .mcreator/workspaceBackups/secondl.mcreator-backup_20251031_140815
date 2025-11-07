@@ -1,0 +1,83 @@
+{
+  "mod_elements": [
+    {
+      "name": "Testparticle",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "testparticle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/secondl/client/particle/TestparticleParticle.java",
+          "src/main/resources/assets/secondl/particles/testparticle.json"
+        ]
+      }
+    },
+    {
+      "name": "TestRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "test_rightclicked",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/secondl/procedures/TestRightclickedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Test",
+      "type": "item",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "test",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/secondl/item/TestItem.java",
+          "src/main/resources/assets/secondl/models/item/test.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.secondl.test": "Test"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/secondl/init/SecondlModTabs.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/secondl/SecondlMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/secondl/init/SecondlModParticleTypes.java",
+      "src/main/java/net/mcreator/secondl/init/SecondlModParticles.java",
+      "src/main/java/net/mcreator/secondl/init/SecondlModItems.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "secondl",
+    "modName": "SecondL",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "net.mcreator.secondl"
+  },
+  "mcreatorVersion": 202500228610
+}

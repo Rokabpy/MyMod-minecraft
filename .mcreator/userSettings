@@ -1,0 +1,22 @@
+{
+  "workspacePanelIconSize": "TILES",
+  "workspacePanelSortType": "CREATED",
+  "workspacePanelSortAscending": true,
+  "projectBrowserSplitPos": 242,
+  "projectBrowserState": {
+    "expandedPaths": [
+      "[, SecondL]",
+      "[, SecondL, Source (Gradle)]",
+      "[, SecondL, Source (Gradle), C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net]",
+      "[, SecondL, Source (Gradle), C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator]",
+      "[, SecondL, Source (Gradle), C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator\\secondl]",
+      "[, SecondL, Source (Gradle), C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator\\secondl, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator\\secondl\\client]",
+      "[, SecondL, Source (Gradle), C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator\\secondl, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator\\secondl\\client, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator\\secondl\\client\\particle]",
+      "[, SecondL, Source (Gradle), C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator\\secondl, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\java\\net\\mcreator\\secondl\\item]",
+      "[, SecondL, Resources (Gradle)]",
+      "[, SecondL, Resources (Gradle), C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\resources\\assets]",
+      "[, SecondL, Resources (Gradle), C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\resources\\assets, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\resources\\assets\\secondl]",
+      "[, SecondL, Resources (Gradle), C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\resources\\assets, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\resources\\assets\\secondl, C:\\Users\\krits\\OneDrive\\Desktop\\temp2\\src\\main\\resources\\assets\\secondl\\effeks]"
+    ]
+  }
+}
